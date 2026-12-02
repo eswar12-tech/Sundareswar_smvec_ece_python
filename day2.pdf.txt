@@ -1,0 +1,187 @@
+#P1:
+
+a=-10/3
+b=-10//3
+print(a,b)
+c=int(input())
+d=c/3
+e=c//3
+print(d,e)
+
+
+#P2:
+
+#discount
+price=float(input("enter price"))
+qt=int(input("enter qt"))
+dis=float(input("enter dis"))
+
+a=price*qt
+diss=a*dis//100
+
+f=a-diss
+print(f)
+
+#P3
+#time calculation
+totsec=int(input())
+hours=totsec//3600
+remsec=totsec%3600
+min=remsec//60
+sec=remsec%60
+print(hours)
+print(min)
+print(sec)
+
+#P4
+#relational operator
+mark=int(input())
+pasmark=int(input())
+print("passed",mark>=pasmark)
+print("distinction",mark>=75)
+
+
+#P5
+#and or not operator
+username="esh"
+passw="python123"
+etname=input()
+etpass=input()
+usercrt= etname==username
+passcrt= etpass==passw
+loginsuc = usercrt and passcrt
+print("username correct:",username)
+print("password correct:",passw)
+print("sucess",loginsuc)
+
+
+#P6
+#or logic
+mark = int(input())
+medal = int(input())
+print("freeseat:", mark >= 90 or medal>0<3)
+
+
+
+#P7
+#bank programme
+bal=float(input())
+deposit=float(input())
+bal+=deposit
+print(bal)
+withdraw = int(input())
+bal-=withdraw
+print(bal)
+mul=int(input())
+bal*=mul
+print(bal)
+div=int(input())
+bal//=div
+print(bal)
+
+#P8
+#bitwise operator
+a=int(input())
+b=int(input())
+A=bin(a)
+B=bin(b)
+print(A)
+print("AND",a&b)
+print("OR",a | b)
+
+#P9
+#identity operator
+a=[10,20,30,]
+b=[10,20,30,]
+print("Equal values:", a == b)
+print("same object:", a is b)
+print("Different objects:", a is not b )
+
+#P10
+#membership operator
+marks = [78,85,93,67]
+print(85 in marks)
+print(100 in marks)
+print(100 not in marks)
+
+#P10
+#question 1
+n=int(input())
+print("div by 5" or "not div by 5"[n%5])
+
+#P11
+#question 2
+a=int(input())
+b=int(input())
+print((b,a)[a>b])
+
+#P10
+#leap year
+
+year=int(input("enter year"))
+print("leap year", year // 4 or year//400 and year%100 !=0)
+
+
+#problem 1
+number=int(input())
+lowlimit=int(input())
+upperlimit=int(input())
+print("yes",number >= lowlimit and number <= upperlimit)
+
+#problem 3
+a=int(input("enter a number"))
+b=int(input("enter a number"))
+print("addition",a+b)
+print("subtraction",a-b)
+print("Multiplication",a*b)
+print("division",a/b)
+print("floor division",a//b)
+print("modulus",a%b)
+print("Exponentitaion",a^b)
+
+
+#problem 2
+a=int(input())
+b=int(input())
+A=bin(a)
+B=bin(b)
+print(A)
+print("AND",a&b)
+print("OR",a | b)
+
+#problem 4
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+a = a ^ b
+b = a ^ b
+a = a ^ b
+
+print("After swapping:")
+print(f"A = {a}")
+print(f"B = {b}")
+
+#problem 5
+
+list = [1,2,3]
+list1 =[1,2,3]
+print("equal",list == list1)
+print("same",list is list1)
+
+#problem 6
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+x, y = a, b
+while y != 0:
+x, y = y, x % y
+
+are_coprime = (a > 0) and (b > 0) and (x == 1)
+print(are_coprime)
+
+
+
+
+
+
