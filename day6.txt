@@ -1,0 +1,104 @@
+#looping and nested loop:
+#p1:
+'''r = int(input())
+c = int(input())
+
+seat = 1
+
+for i in range(r):
+    for j in range(c):
+        print(seat,end=" ")
+        seat+=1
+    print()'''
+
+
+#p2:
+'''n = int(input())
+m = int(input())
+
+for i in range(n):
+    for j in range(m):
+        attd=input()
+        print(attd,end=" ")
+    print()'''
+
+#p3:
+'''n=int(input())
+m=int(input())
+for i in range(1, n + 1):
+    print("Table:", i)
+
+    for j in range(1, m + 1):
+        print(i, "X", j, "=", i*j)
+    print()'''
+
+#p4:
+''''r = int(input())
+c = int(input())
+
+seat = 1
+for i in range(r):
+    for j in range(c):
+        print(seat,end=" ")
+        seat+=1
+    print()
+
+#p5:
+
+n = int(input())
+m = int(input())
+for i in range(n):
+    total=0
+    print("student",i+1)
+
+    for j in range(m):
+        marks = int(input())
+        total += marks
+    average = total / m
+    print("Total marks:", total)
+    print("Average:", average)'''
+
+#p1
+#string
+'''n=input()
+n="J"+n[1:]
+print(n)
+'''
+
+
+#p2:
+'''word=input()
+print(word[2:4])
+print(word[0:3])
+print(word[:4])
+print(word[2:])
+
+'''
+#p3:
+
+''''w="python prog"
+print(w.title())
+w1="python proewsgxrdhcvyvgt"
+print(w1.strip())'''
+
+#p4:
+'''s=input()
+s=s.lower()
+s=s.replace(" ","_")
+print(s)'''
+
+#p5:
+'''a=input()
+b=input()
+print(b,a.find(b))'''
+
+
+#p6:
+a=input()
+a=a.count()
+print(a)
+
+
+
+
+

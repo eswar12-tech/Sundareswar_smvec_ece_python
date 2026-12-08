@@ -1,0 +1,223 @@
+#programme 2
+'''mmark=float(input())
+smark=float(input())
+avg=(mmark+smark)/2
+print("schlarship available",mmark>=80 and smark>=80 and avg>=85)'''
+
+
+#programme 3
+'''bill = int(input("Enter the bill amount: "))
+
+discount = (5000 > bill > 2000) * (bill * 0.05) + (10000 > bill > 5000) * (bill * 0.1) + (bill > 10000) * (bill * 0.2)
+
+print("Discount Amount:", discount)
+print("Final Bill Amount:", bill - discount)'''
+
+#programme 4
+'''eunit=int(input())
+rate= (0<eunit<=100)*(eunit*2) + (100<eunit<=200)*(200+(eunit-100)*3) + (eunit>200)*(500+(eunit-200)*5)
+print(rate)'''
+
+#programme 5
+'''uname=input()
+pword=input()
+usname="ece"
+psword="12345"
+a=uname == usname
+b=pword == psword
+user= a and b
+print(user)
+
+#programme 6
+totsec=int(input())
+hours=totsec//3600
+remsec=totsec%3600
+min=remsec//60
+sec=remsec%60
+print(hours)
+print(min)
+print(sec)
+'''
+
+#programme 7
+'''exp=int(input("enter experience"))
+prate=int(input("enter prating"))
+adc=int(input("enter attendance"))
+print("medal approved",exp>=5 and prate>=8 and adc>=90)'''
+
+
+#programme 8
+'''fd=int(input("enter four digit number"))
+f=fd%10
+y=fd%10000//1000
+sum=f+y
+result=("true","false")[sum%2]
+print(result)'''
+
+#programme 9
+
+'''amt=int(input())
+mem=input()
+print("free delivery",amt>=999 or mem == premium)'''
+
+#programme 10
+'''abal=int(input())'''
+
+#conditional statements
+#p1
+'''per=float(input())
+if (per>=70):
+    print("cleared")
+print("interview end")'''
+
+#p2
+'''storage=int(input())
+if (storage>=80):
+    print("alert")
+print("normal")'''
+
+#p3
+'''billamt=int(input())
+bal=int(input())
+if(bal>=billamt):
+    print("success")
+else:
+    print("insuffcient bal")'''
+
+#p4
+'''pword=input()
+a=len(pword)
+if(a>8):
+    print("nala password")
+else:
+    print("dummy password")'''
+
+#p5
+'''acc=int(input())
+if(acc>=90):
+    print("outstanding")
+elif(80<acc<90):
+        print("good")
+elif(64<acc<80):
+        print("avg")
+else:
+    print("need improvement")'''
+
+#p6
+'''cat=int(input())
+if cat==18000:
+    print("premium")
+elif cat==10000:
+    print("diamond")
+elif cat == 5000:
+    print("gold")
+else:
+    print("silver")'''
+
+#p7
+'''username=input()
+pword=input()
+if(username=="student"):
+    if(pword=="123@123"):
+        print("login successful")
+    else:
+        print("password thapu")
+else:
+    print("both thapuuu")'''
+
+#p8:
+'''idcard=input("idcard:yes or no:")
+hticket=input("hticket:yes or no:")
+atd=int(input())
+if(idcard=="yes" and hticket=="yes" and atd>=80):
+    print("exam attend panu")
+else:
+    print("attend pana mudiyathu ")'''
+
+#p9:
+'''hospital=input()
+match hospital:
+    case "critical":
+        print("serious stage")
+    case "high priority":
+        print("needs caring")
+    case "normal":
+        print("better condition")
+    case "general":
+        print("good")
+    case _:
+        print("enter correct category")'''
+
+#pratice programme:
+
+#p15:
+'''age=int(input())
+if(18<age<30):
+    print("premium 5000")
+elif(31<age<45):
+    print("preminum 7000")
+elif(46<age<60):
+    print("premium 10000")
+else:
+    print("not eligible")'''
+
+#p14:
+'''hour=float(input())
+amt=0
+if (hour<=2):
+    print("30 rs per hour")
+    amt=hour*30
+    print(amt)
+elif(3<=hour<=5):
+    print("50 rs per additional hour")
+    amt=(2*30)+(hour-2)*50
+    print(amt)
+else:
+    print("40rs per addtional hour")
+    amt=(2*30)+(3*50)+(hour-5)*40
+    print(amt)'''
+
+#p13
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

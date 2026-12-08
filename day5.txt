@@ -1,0 +1,152 @@
+#looping programme:
+#p1:
+'''n=int(input())
+d=int(input())
+count=0
+while n>0:
+    a=n%10
+    if a==d:
+        count+=1
+    n=n//10
+print(count)'''
+        
+#p2:
+'''a=int(input())
+c=abs(a)
+print(c)'''
+
+
+#p3
+'''a=int(input())
+tem=a
+su=0
+while a>0:
+    c=a%10
+    su=c
+    a=a//10
+
+if tem%su == 0:
+    print("harshad number")
+else:
+    print("not a harshad number")'''
+
+
+#p4:
+'''n = int(input("Enter how many numbers: "))
+
+for i in range(n):
+    a = int(input("Enter a number: "))
+    if a % 5 == 0:
+        continue
+
+    print(a)
+
+#p5:
+n = int(input("Enter a number: "))
+
+for i in range(n, 0, -1):
+    if n % i == 0:
+        print(i)'''
+
+#p6:
+'''a=int(input())
+n=int(input())
+for i in range (a,n):
+    print("loki ")
+while a>n:
+    print("loki")
+    a+=1'''
+    
+#p7:
+'''n=int(input())
+i=2
+while n > 1:
+    if n % i == 0:
+        print(i,end="")
+        n//=i
+    else:
+        i += 1'''
+
+#p8:
+'''n=int(input())
+candidate = n+1
+while True:
+    temp = candidate
+    reverse = 0
+    while temp > 0:
+        digit = temp % 10 
+        reverse = reverse * 10 + digit
+        temp //=10
+    if candidate == reverse:
+        print(candidate)
+        break
+    candidate += 1'''
+
+#p9
+#nested for loop:
+'''a=int(input())
+b=int(input())
+for i in range(a,b):
+    for j in range(b,i+1):
+        print("*")'''
+
+#p10:
+n=5
+for i in range(n):
+    for j in range(2 * n - 1):
+        if n - i - 1 <=j <=n + i - 1:
+            print("*",end=" ")
+        else:
+            print(" ", end=" ")
+    print()
+
+#p11:
+n=5
+for i in range(n):
+    for j in range(n):
+        if i==0 or i==n-1 or j == 0 or j == n-1:
+            print("*",end=" ")
+        else:
+            print(" ",end le= " ")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    

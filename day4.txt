@@ -1,0 +1,180 @@
+#p1:
+'''sig=input()
+if(sig=="red"):
+    print("STOP")
+elif(sig=="yellow"):
+    print("GET READY")
+elif(sig=="green"):
+    print("GO")
+else:
+    print("INVALID INPUT")'''
+
+#p2:
+'''item=input()
+qu=int(input())
+match item:
+    case "pizza":
+        bill=qu*250
+        print(bill)
+    case "burger":
+        bill=qu*120
+        print(bill)
+    case "sandwich":
+        bill=qu*100
+        print(bill)
+    case "pasta":
+        bill=qu*180
+        print(bill)
+    case _:
+        print("not available")'''
+
+#p3:
+'''pin=int(input())
+cpin=1234
+if(999< pin <=9999):
+    print("continue")
+    if(pin==cpin):
+        print("correct pin")     
+    elif(pin!=cpin):
+        print("Incorrect pin")
+else:
+    print("Invalid pin")'''
+
+#p4:
+'''m1,m2,m3 = map(int,input().split())
+if(m1>=60 and m2>=50 and m3>=50):
+    total=m1+m2+m3
+    print("marks correct")            
+    if(total>=180):
+        print("admission granted")
+    elif(total<180):
+         print("Admission not granted")
+else:
+    print("invalid marks")'''
+             
+
+#looping
+#p1:
+'''for i in range(11,0,-1):
+    print(i)
+i=0
+while (i<10):
+    print(i)
+    i+=1'''
+#p2:
+#sum of n numbers
+'''n=int(input())
+sum=0
+for i in range(0,n):
+    sum+=i
+print(sum)'''
+  
+#p2
+#reverse a number
+'''n=int(input())
+org=n
+rev=0
+while n>0:
+    a=n%10
+    rev=rev*10+a
+    n//=10
+print(rev)
+if(org==rev):
+    print("yes pali")
+else:
+    print("not pali")'''
+
+#p3:
+#factorial
+'''n=int(input())
+fact=1
+while (n>0):
+    fact*=n
+    n=n-1
+print(fact)'''
+
+#p4:
+'''n=5
+l=int(input())
+for i in range (1,l):
+    print(n,"x",i,"=",n*i)'''
+
+
+
+#afternoon programme
+#p1:
+'''n=int(input())
+sum=0
+for i in range (1,):
+    if (n%i)== 0:
+        sum+=i
+if sum == n:
+    print("perfect number")
+else:
+    print("imperfect number")'''
+
+
+#p2:
+'''n = int(input("Enter a number: "))
+count = 0
+
+while n > 0:
+    count = count + 1
+    n = n // 10
+
+print("Number of digits:", count)'''
+
+#p3:
+'''a=input()
+count=0
+for i in a:
+    if i in "aeiouAEIOU":
+        count=count+1
+
+print(count)'''
+
+
+#p4:
+n=int(input())
+result = 0
+place = 1
+while n>0:
+    digit = n%10
+    if digit !=0:
+        result=digit*place*result
+        place*=10
+
+    n//=10
+
+print(result)
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
